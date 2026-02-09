@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="tracker">
+            <h1>Budget app</h1>
+        </div>
+        <div class="section1">
+            <div class="Total-Income">
+                <h2>Total Income</h2>
+                <h3 id="income"></h3>
+            </div>
+
+            <div class="total expense">
+                <h2>Total-Expense</h2>
+                <h3 id="Expense"></h3>
+            </div>
+
+            <div class="Total-Return">
+                <h2>Net-Income</h2>
+                <h3 id="return"></h3>
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="section2">
+
+            <div class="add Expense">
+
+                <label for="item">ITEM:</label>
+                <input type="text" placeholder="enter the item" id="Activity" required><br><br>
+                <label for="amount">AMOUNT:</label>
+                <input type="number" placeholder="example(R100)" id="amount" required><br><br>
+
+                <label for="selected">Activity1</label>
+                <select id="selected">
+                    <option value="Expense">Expense</option>
+                    <option value="income">income</option>
+                </select>
+            </div>
+
+            <br><br>
+            <button onclick="display()">ADD</button>
+
+            <br><br>
+
+            <div class="section3">
+                <table id="budget-table">
+                    <thead>
+
+                        <tr>
+                            <th>Activity-type</th>
+                            <th>Amount(R)</th>
+                            <th>Activity</th>
+                        </tr>
+                    </thead>
+                </table>
+            </div>
+
+        </div>
+        <script src="script.js"></script>
+</body>
+
+</html>

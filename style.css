@@ -1,0 +1,34 @@
+body {
+    background-color: aqua;
+    width: 990px;
+    border: 15px solid black;
+    padding: 50px;
+    margin: 20px;
+    height: 500px;
+}
+
+.body h2 {
+    color: black;
+}
+
+h1 {
+    color: darkmagenta;
+}
+.section1{
+    display: flex;
+    justify-content: space-around;
+}
+.total-expense{
+    background-color: white;
+}
+.Total-Income{
+    background-color: white;
+}
+.Total-Return{
+    background-color: white;
+}
+tr{
+    display: flex;
+    justify-content: space-around;
+    gap: 60px;
+}
